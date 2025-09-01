@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1072820364805",
+    "project_id": "okidoki-customer-8230f",
+    "storage_bucket": "okidoki-customer-8230f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072820364805:android:fa731eb3a7a982d6cf1e6c",
+        "android_client_info": {
+          "package_name": "com.example.okidoki_customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF3Un0dgKBnphX87d4UERAyMlNDa2GNH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
